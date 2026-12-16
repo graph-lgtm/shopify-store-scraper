@@ -1,0 +1,9 @@
+{
+  "storeUrls": [
+    "https://www.allbirds.com/collections/mens",
+    "gymshark.com"
+  ],
+  "maxProductsPerStore": 100,
+  "includeDescription": false,
+  "maxResults": 200
+}
